@@ -4,7 +4,7 @@ export type User = {
   email: string;
 };
 
-export type AuthRepsonse = {
+export type AuthResponse = {
   message: string;
   token: string;
   user: User;
