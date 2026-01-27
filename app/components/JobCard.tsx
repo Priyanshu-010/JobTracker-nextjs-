@@ -1,9 +1,16 @@
-import React from 'react'
+"use client";
 
-function JobCard() {
+import Link from "next/link";
+import { Job } from "../types/job";
+
+export default function JobCard({ job }: { job: Job }) {
   return (
-    <div>JobCard</div>
-  )
-}
+    <div>
+      <h3>{job.company}</h3>
+      <p>{job.role}</p>
+      <p>{job.status}</p>
 
-export default JobCard
+      <Link href={`/jobs/${job._id}`}>View</Link>
+    </div>
+  );
+}
